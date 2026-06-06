@@ -8,7 +8,7 @@ app = Flask(__name__)
 import os
 
 # Doğrudan anahtarı yazmak yerine çevresel değişkenden okumasını sağlıyoruz
-stripe.api_key = "GECICI_ANAHTAR"
+stripe.api_key = "sk_test_51TfHDXAw4wMz3BYMnqq1QwWJBCtHXX03UD58SFcsI3prcHDnvPpqgany2o56o7FV1wMgH1PWlGMdbOsJkQZKMnzx00QW2DUpvH"
 
 # Kendi Stripe test anahtarını buraya yapıştırmayı unutma dostum!
 
